@@ -230,6 +230,7 @@ PoolManager.Swap.handlerWithLoader({
       sqrtPriceX96: event.params.sqrtPriceX96,
       tick: event.params.tick,
       logIndex: BigInt(event.logIndex),
+      enumTest: "VALUE1"
     };
     // Use immutability pattern
     context.Bundle.set({
